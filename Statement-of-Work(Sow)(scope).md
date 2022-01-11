@@ -7,3 +7,17 @@
     * admin
     * pro
     * basic
+
+## f2-products
+  1. games
+      * free
+      * paid
+  1. merch
+  1. promotions
+
+## f3-messaging
+  1. email
+  2. realtime-chat
+
+
+  
