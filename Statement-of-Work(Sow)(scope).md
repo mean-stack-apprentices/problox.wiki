@@ -8,7 +8,7 @@
     * pro
     * basic
 
-users : { email, role, username, first, last}
+users : { email, role, username, first, last, password?}
 
 ## f2-products
   1. games
