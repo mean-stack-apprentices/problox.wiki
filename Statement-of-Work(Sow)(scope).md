@@ -8,6 +8,8 @@
     * pro
     * basic
 
+users : { email, role, username, first, last}
+
 ## f2-products
   1. games
       * free
@@ -15,9 +17,13 @@
   1. merch
   1. promotions
 
+product : { name, price, description, *imgurl}
+promotion: { discount, experation }
+
 ## f3-messaging
   1. email
   2. realtime-chat
 
+message: { to, from, body, type}
 
   
